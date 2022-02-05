@@ -3,16 +3,16 @@
 ### General
 - [ ] Transient window handling
 - [ ] Urgent window handling
-- [ ] Window movement by mouse
+- [ ] Window resize by mouse
 - [ ] ICCCM Compliance
 - [ ] EWMH Compliance
+- [ ] Improve the way code registers shortcuts (by name instead of hardcoded key codes)
+- [ ] Support zoom of desktop and frames
 
 ### Frames
 - [ ] Minimize buttons in titlebars
 - [ ] Maximize buttons in titlebars
 - [ ] Add window icons to titlebars
-- [ ] Context menu on frame
-- [ ] Expose F12 tools for frames
 
 ### Desktop
 - [ ] Shortcuts to send window directly to tag
@@ -22,7 +22,7 @@
 ### Big Ideas
 - [ ] Configuration (pluggable frames/desktops?)
 
-### Crazy Ideas
+### "No Bad Ideas" Ideas
 - [ ] React server components across the main/renderer boundary
 
 
@@ -30,3 +30,5 @@
 
 - [ ] Drag and drop not working in Chromium-based windows (VS Code)
 - [ ] Intermittent input focus loss issues
+    - Lost if switching tag from a tag that currently has focus to another one.
+- [ ] Win+O switches windows into inactive tags if tags differ between windows
