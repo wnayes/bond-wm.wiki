@@ -6,8 +6,7 @@
 - [ ] Window resize by mouse
 - [ ] ICCCM Compliance
 - [ ] EWMH Compliance
-- [ ] Improve the way code registers shortcuts (by name instead of hardcoded key codes)
-- [ ] Support zoom of desktop and frames
+- [ ] Refine the way code registers shortcuts (less picky about casing)
 
 ### Frames
 - [ ] Minimize buttons in titlebars
@@ -22,7 +21,7 @@
 ### Big Ideas
 - [ ] Configuration (pluggable frames/desktops?)
 
-### "No Bad Ideas" Ideas
+### "There Are No Bad Ideas" Ideas
 - [ ] React server components across the main/renderer boundary
 
 
@@ -31,4 +30,6 @@
 - [ ] Drag and drop not working in Chromium-based windows (VS Code)
 - [ ] Intermittent input focus loss issues
     - Lost if switching tag from a tag that currently has focus to another one.
+    - Mouse movement not detected on desktop, prevents enternotify from working sometimes.
 - [ ] Win+O switches windows into inactive tags if tags differ between windows
+- [ ] Windows too big after leaving fullscreen
