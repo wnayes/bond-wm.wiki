@@ -2,9 +2,9 @@
 
 ### General
 - [ ] Transient window handling
+- [ ] Respect WM_HINTS indication of "not accepting focus"
 - [ ] ICCCM Compliance
 - [ ] EWMH Compliance
-- [ ] Refine the way code registers shortcuts (less picky about casing)
 
 ### Frames
 - [ ] Minimize buttons in titlebars
@@ -12,7 +12,6 @@
 - [ ] Add window icons to titlebars
 
 ### Desktop
-- [ ] Select multiple tags at once
 - [ ] Mouse selection box over desktop area (out of scope?)
 
 ### Big Ideas
@@ -28,3 +27,6 @@
 - [ ] Intermittent input focus loss issues
     - Mouse movement not detected on desktop, prevents enternotify from working sometimes.
 - [ ] Windows too big after leaving fullscreen
+
+## Could Be Better
+- [ ] Refine the way code registers shortcuts (less picky about casing)
