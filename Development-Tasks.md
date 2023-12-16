@@ -5,15 +5,16 @@
 - [ ] Further EWMH Compliance
 
 ### Frames
-- [ ] Preload frames in the background so they are ready to display faster?
+- [ ] 
 
 ### Desktop
 - [ ] Feedback when entering incorrect program name in run field.
 - [ ] Mouse selection box over desktop area (out of scope?)
 - [ ] Snapping feature when dragging to edges
+- [ ] Desktop icon display
 
 ### Big Ideas
-- [ ] Configuration (pluggable frames/desktops?)
+- [ ] 
 
 ### "There Are No Bad Ideas" Ideas
 - [ ] React server components across the main/renderer boundary
