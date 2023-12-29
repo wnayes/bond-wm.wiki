@@ -12,6 +12,12 @@
 - [ ] Mouse selection box over desktop area (out of scope?)
 - [ ] Snapping feature when dragging to edges
 - [ ] Desktop icon display
+- [ ] Ability to split one physical screen into more than one logical screen.
+- [ ] Rotated monitors handling?
+- [ ] Support adding tags dynamically, like the new tab button in a browser.
+
+### Layouts
+- [ ] Ability to control the splitting of tiling mode with shortcuts.
 
 ### Big Ideas
 - [ ] 
