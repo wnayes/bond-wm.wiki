@@ -8,10 +8,8 @@
 - [ ] 
 
 ### Desktop
-- [ ] Feedback when entering incorrect program name in run field.
 - [ ] Mouse selection box over desktop area (out of scope?)
 - [ ] Snapping feature when dragging to edges
-- [ ] Desktop icon display
 - [ ] Ability to split one physical screen into more than one logical screen.
 - [ ] Rotated monitors handling?
 - [ ] Support adding tags dynamically, like the new tab button in a browser.
